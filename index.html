@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="./style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Noto+Sans+JP:wght@100..900&family=Playwrite+AU+QLD:wght@100..400&family=Playwrite+HU:wght@100..400&family=Playwrite+PL:wght@100..400&display=swap"
+        rel="stylesheet">
+
+    <!-- Animation style -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <!-- AOS animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+</head>
+
+<body>
+    <div id="container">
+        <!-- Navbar -->
+        <nav>
+            <img class="logo" src="./Images/Logo.jpg" alt="no image">
+            <!-- Links -->
+            <ul>
+                <li class="list-items"><a class="links" href="#home">Home</a></li>
+                <li class="list-items"><a class="links" href="#about">About</a></li>
+                <li class="list-items"><a class="links" href="#skill">Skill</a></li>
+                <li class="list-items"><a class="links" href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <!-- Home -->
+        <section id="home">
+            <div class="home-content">
+                <h1 class="animate__animated animate__rubberBand" id="username">I'M Maria <span id="lname">Joe</span>
+                </h1>
+                <p id="user-details">This is my official portfolio website to showcase my journey <br> and work in
+                    phototgraphy</p>
+                <a id="download" href="./Images/Skoda Full Project (1) final.pdf" download="">VIEW BROCHURE</a>
+            </div>
+            <div class="home-image">
+                <!-- Shape -->
+                <img class="group1" id="shape" src="./Images/bg.png" alt="shape">
+                <!-- Girl -->
+                <img class="group1" id="girl" src="./Images/ladyy.png" alt="girl">
+            </div>
+        </section>
+        <!-- About Me -->
+        <section id="about">
+            <div class="sectionhead">
+                <h2 class="mainHead">About Me</h2>
+                <Span class="subHead">Introduction</Span>
+            </div>
+            <div class="aboutbody">
+                <div class="aboutimg">
+                    <img data-aos="fade-right" src="./Images/about-removebg-preview.png" alt="">
+                </div>
+                <div class="aboutContent">
+                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Laborum sed aliquid tempora nostrum ut
+                        aliquam excepturi et placeat at dolor quas doloremque reiciendis repellat a sapiente culpa,
+                        illo, minus magni.</p>
+                    <div class="information">
+                        <div class="iforbox">
+                            <i class="fa-solid fa-user"></i>
+                            <span>Maria Joe</span>
+                        </div>
+                        <div class="iforbox">
+                            <i class="fa-solid fa-phone"></i>
+                            <span>9747524267</span>
+                        </div>
+                        <div class="iforbox">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>mariajoe@gmail.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Skills -->
+        <section id="skill">
+            <div class="sectionhead">
+                <h2 class="mainHead">Skills</h2>
+                <Span class="subHead">My Skills</Span>
+            </div>
+            <div class="skillcontent">
+                <div class="progressBars">
+
+                    <!-- portrait div -->
+                    <div class="bars">
+                        <h3 class="barHead">Portrait</h3>
+                        <span class="barPercent">93%</span>
+                        <div class="baseBar"></div>
+                        <div class="baseBar portBar" data-aos="fade-right" data-aos-offset="300"
+                            data-aos-easing="ease-in-sine"></div>
+                    </div>
+                    <!-- Landscape -->
+                    <div class="bars">
+                        <h3 class="barHead">Landscape</h3>
+                        <span class="barPercent">81%</span>
+                        <div class="baseBar"></div>
+                        <div class="baseBar landBar" data-aos="fade-right" data-aos-offset="300"
+                            data-aos-easing="ease-in-sine"></div>
+                    </div>
+                    <!-- Editing -->
+                    <div class="bars">
+                        <h3 class="barHead">Editing</h3>
+                        <span class="barPercent">90%</span>
+                        <div class="baseBar"></div>
+                        <div class="baseBar editBar" data-aos="fade-right" data-aos-offset="300"
+                            data-aos-easing="ease-in-sine"></div>
+                    </div>
+                    <!-- Wildlife -->
+                    <div class="bars">
+                        <h3 class="barHead">Wildlife</h3>
+                        <span class="barPercent">87%</span>
+                        <div class="baseBar"></div>
+                        <div class="baseBar wildBar" data-aos="fade-right" data-aos-offset="300"
+                            data-aos-easing="ease-in-sine"></div>
+                    </div>
+
+                </div>
+                <div class="skillImage">
+                    <img class="mySkill" src="./Images/skill.jpg" alt="Skills">
+                </div>
+            </div>
+        </section>
+        <!-- contact -->
+        <section id="contact">
+            <div class="sectionhead">
+                <h2 class="mainHead">Contacts</h2>
+                <Span class="subHead">My Contacts</Span>
+            </div>
+            <div class="iconCollection">
+                <!-- Linkedin -->
+                <div class="icon">
+                    <a href=""><i class="fa-brands fa-linkedin brands"></i></a>
+                </div>
+                <!-- Github -->
+                <div class="icon">
+                    <a href=""><i class="fa-brands fa-github brands"></i></a>
+                </div>
+                <!-- Twitter -->
+                <div class="icon">
+                    <a href=""><i class="fa-brands fa-x-twitter brands"></i></a>
+                </div>
+                <!-- Watsapp -->
+                <div class="icon">
+                    <a href=""><i class="fa-brands fa-whatsapp brands"></i></a>
+                </div>
+                <!-- Facebook -->
+                <div class="icon">
+                    <a href=""><i class="fa-brands fa-facebook brands"></i></a>
+                </div>
+                <!-- Instagram -->
+                <div class="icon">
+                    <a href=""><i class="fa-brands fa-instagram brands"></i></a>
+                </div>
+            </div>
+        </section>
+        <!-- Footer -->
+        <footer>
+            <p id="copyright">&copy; Maria Joe Photography Portfolio - June 2024,&reg; All Rights Reserved</p>
+            <div class="icon upArrow">
+                <a href="#container"><i class="fa-solid fa-angle-up brands"></i></a>
+            </div>
+        </footer>
+    </div>
+    <!-- AOS Animation Script -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+
+</body>
+
+</html>
